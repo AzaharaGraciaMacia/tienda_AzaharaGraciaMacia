@@ -1,0 +1,23 @@
+/* ===== Cabecera ===== */
+.cabecera .logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* ===== Menú lateral de categorías ===== */
+/* Las subcategorías van con sangría para que se vea que están dentro de su categoría */
+.menu-categorias .subcategoria {
+    padding-left: 2rem;
+    font-size: 0.95rem;
+}
+
+/* ===== Pie de página ===== */
+.pie a {
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+}
+
+.pie a:hover {
+    color: #ffffff;
+}
