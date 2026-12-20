@@ -12,6 +12,17 @@
     font-size: 0.95rem;
 }
 
+/* ===== Tarjetas de producto ===== */
+/* Hueco gris de la imagen mientras no haya fotos */
+.producto-imagen {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9ecef;
+    color: #6c757d;
+}
+
 /* ===== Pie de página ===== */
 .pie a {
     color: rgba(255, 255, 255, 0.5);
