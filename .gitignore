@@ -1,0 +1,11 @@
+# Archivos del entorno
+.idea
+
+# Archivos temporales de Google Drive
+desktop.ini
+
+# Archivos con credenciales
+credenciales.php
+
+# Archivos de log
+logs/*.log
